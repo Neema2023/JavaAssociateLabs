@@ -290,6 +290,4 @@ After completing this project, the following concepts were reinforced:
 
 ---
 
-# Author
 
-Advanced Java Laboratory Exercises – Week 1
